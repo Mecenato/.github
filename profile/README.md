@@ -1,12 +1,7 @@
 ## Oh, hi there! 👋
 
-<!--
-
-**Here are some ideas to get you started:**
-
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+Mecenato Holdings is am umbrella holding company based in Singapore.
+We are currently focused on:
+1. Continuing to support Habitto Japan's product-market fit.
+2. Supporting the incorporation of a new AI+Onchain B2C business in the UAE.
+3. Nurturing the first steps of a venture in the AI+arts space.
